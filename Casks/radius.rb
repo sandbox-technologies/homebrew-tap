@@ -4,13 +4,12 @@ cask "radius" do
   version :latest
   sha256 :no_check
 
-  url "https://radiusbrowser.com/download/latest/darwin/#{arch}"
+  url "https://radiusbrowser.com/download/latest/darwin/#{arch}?source=homebrew"
   name "Radius"
-  desc "macOS browser built for coding agents"
+  desc "Browser built for coding agents"
   homepage "https://radiusbrowser.com/"
 
-  auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Radius.app"
   binary "#{appdir}/Radius.app/Contents/Resources/cli/radius"
